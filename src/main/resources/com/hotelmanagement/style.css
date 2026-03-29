@@ -1,0 +1,172 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-padding: 20 0 10 0;
+}
+
+.title-main {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.title-sub {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2563eb;
+    -fx-padding: 0 0 10 0;
+}
+
+.login-root {
+    -fx-background-color: linear-gradient(to bottom, #f7f7f7, #e8eef2);
+}
+
+.login-form {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #d0d7de;
+    -fx-border-radius: 10;
+}
+
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.header-bar {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.header-time {
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.header-stat {
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+.room-tile {
+    -fx-background-color: #f3f4f6;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-alignment: center;
+}
+
+.room-free {
+    -fx-background-color: #98c9a3;
+}
+
+.room-partial {
+    -fx-background-color: #f4a261;
+}
+
+.room-full {
+    -fx-background-color: #e76f51;
+}
+
+.room-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.selected-room-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1d4ed8;
+}
+
+.section-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f766e;
+}
+
+.clock-city {
+    -fx-font-weight: bold;
+}
+
+.detail-label {
+    -fx-font-weight: bold;
+}
+
+.error-text {
+    -fx-text-fill: #b00020;
+}
+
+.room-selected {
+    -fx-border-color: #1d4ed8;
+    -fx-border-width: 2;
+}
+
+.status-text {
+    -fx-font-weight: bold;
+}
+
+.status-icon {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.status-available {
+    -fx-text-fill: #1b5e20;
+}
+
+.status-unavailable {
+    -fx-text-fill: #b00020;
+}
+
+.status-icon-available {
+    -fx-text-fill: #1b5e20;
+}
+
+.status-icon-unavailable {
+    -fx-text-fill: #b00020;
+}
+
+.availability-summary {
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+.tab-rooms {
+    -fx-background-color: #f3fbf6;
+}
+
+.tab-room-admin {
+    -fx-background-color: #fff7e6;
+}
+
+.tab-employee {
+    -fx-background-color: #eef6ff;
+}
+
+.tab-customer {
+    -fx-background-color: #fff1f2;
+}
+
+.tab-pane .tab.tab-label-rooms .tab-label {
+    -fx-text-fill: #1b5e20;
+}
+
+.tab-pane .tab.tab-label-room-admin .tab-label {
+    -fx-text-fill: #b45309;
+}
+
+.tab-pane .tab.tab-label-employee .tab-label {
+    -fx-text-fill: #1d4ed8;
+}
+
+.tab-pane .tab.tab-label-customer .tab-label {
+    -fx-text-fill: #be123c;
+}

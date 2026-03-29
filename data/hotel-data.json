@@ -1,0 +1,900 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Room 1",
+      "type": "Double",
+      "capacity": 2,
+      "price": 150.0
+    },
+    {
+      "id": 2,
+      "name": "Room 2",
+      "type": "Double",
+      "capacity": 2,
+      "price": 150.0
+    },
+    {
+      "id": 3,
+      "name": "Room 3",
+      "type": "Double",
+      "capacity": 2,
+      "price": 150.0
+    },
+    {
+      "id": 4,
+      "name": "Room 4",
+      "type": "Double",
+      "capacity": 2,
+      "price": 150.0
+    },
+    {
+      "id": 5,
+      "name": "Room 5",
+      "type": "Double",
+      "capacity": 2,
+      "price": 150.0
+    },
+    {
+      "id": 6,
+      "name": "Room 6",
+      "type": "Triple",
+      "capacity": 3,
+      "price": 200.0
+    },
+    {
+      "id": 7,
+      "name": "Room 7",
+      "type": "Triple",
+      "capacity": 3,
+      "price": 200.0
+    },
+    {
+      "id": 8,
+      "name": "Room 8",
+      "type": "Triple",
+      "capacity": 3,
+      "price": 200.0
+    },
+    {
+      "id": 9,
+      "name": "Room 9",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 10,
+      "name": "Room 10",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 11,
+      "name": "Room 11",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 12,
+      "name": "Room 12",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 13,
+      "name": "Room 13",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 14,
+      "name": "Room 14",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 15,
+      "name": "Room 15",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 16,
+      "name": "Room 16",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 17,
+      "name": "Room 17",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 18,
+      "name": "Room 18",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 19,
+      "name": "Room 19",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 20,
+      "name": "Room 20",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 21,
+      "name": "Room 21",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 22,
+      "name": "Room 22",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 23,
+      "name": "Room 23",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 24,
+      "name": "Room 24",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    },
+    {
+      "id": 25,
+      "name": "Room 25",
+      "type": "Standard",
+      "capacity": 2,
+      "price": 100.0
+    }
+  ],
+  "employees": [
+    {
+      "username": "admin",
+      "password": "admin",
+      "role": "Administrator",
+      "id": "9cf92633-c42b-4ad2-b566-0093ab291fcc",
+      "fullName": "Admin User",
+      "email": "admin@hotel.local",
+      "phone": "0000000000"
+    }
+  ],
+  "customers": [
+    {
+      "id": "1b0c5b33-891a-4c11-be28-860d3934d42f",
+      "fullName": "Yagmur Tüloğlu",
+      "email": "test@test.com",
+      "phone": "05505555555"
+    },
+    {
+      "id": "d869c42d-a999-4821-bf95-03e2773dbdf1",
+      "fullName": "Chris Martin",
+      "email": "chris.martin2@example.com",
+      "phone": "0518106964"
+    },
+    {
+      "id": "f6cb98f9-cda9-4995-a2b6-4d33b673de96",
+      "fullName": "Cameron Jackson",
+      "email": "cameron.jackson3@example.com",
+      "phone": "0582055264"
+    },
+    {
+      "id": "571d2a8e-46d8-41c1-9cf0-920d758b692b",
+      "fullName": "Morgan Moore",
+      "email": "morgan.moore4@example.com",
+      "phone": "0585333597"
+    },
+    {
+      "id": "9f96ce9b-1b17-4885-8028-5d59bdff152f",
+      "fullName": "Chris Taylor",
+      "email": "chris.taylor5@example.com",
+      "phone": "0556948945"
+    },
+    {
+      "id": "39822387-18d9-4423-a3b9-42e9a0542566",
+      "fullName": "Taylor White",
+      "email": "taylor.white6@example.com",
+      "phone": "0591752534"
+    },
+    {
+      "id": "67e1b613-4444-43f2-a2c9-f0c60afd6254",
+      "fullName": "Jamie Martin",
+      "email": "jamie.martin7@example.com",
+      "phone": "0509341488"
+    },
+    {
+      "id": "fdba47c9-995b-4dd7-8f08-a39e0f4a6c6d",
+      "fullName": "Reese Harris",
+      "email": "reese.harris8@example.com",
+      "phone": "0518482860"
+    },
+    {
+      "id": "64aae9ca-3d08-4fc7-9726-0053954acb26",
+      "fullName": "Jamie Thomas",
+      "email": "jamie.thomas9@example.com",
+      "phone": "0559623983"
+    },
+    {
+      "id": "e4302e1c-bcb4-4ba1-a002-706ab25709fc",
+      "fullName": "Quinn Martin",
+      "email": "quinn.martin10@example.com",
+      "phone": "0595608561"
+    },
+    {
+      "id": "e1170035-6710-4878-8215-5d5b8451af51",
+      "fullName": "Chris Harris",
+      "email": "chris.harris11@example.com",
+      "phone": "0510220472"
+    },
+    {
+      "id": "39bec9b9-0f63-42a7-9131-a83e3d6d9711",
+      "fullName": "Avery Jackson",
+      "email": "avery.jackson12@example.com",
+      "phone": "0547876728"
+    },
+    {
+      "id": "f0a26278-9a72-44b7-b2f9-339667f3f9bf",
+      "fullName": "Taylor White",
+      "email": "taylor.white13@example.com",
+      "phone": "0507079982"
+    },
+    {
+      "id": "9277d532-da3b-430d-971a-3de9fd67f977",
+      "fullName": "Cameron Wilson",
+      "email": "cameron.wilson14@example.com",
+      "phone": "0545407395"
+    },
+    {
+      "id": "c2889d4c-871a-4756-bdda-30484c85114c",
+      "fullName": "Taylor Johnson",
+      "email": "taylor.johnson15@example.com",
+      "phone": "0578863938"
+    },
+    {
+      "id": "ddfd959a-d237-4a3a-9e16-5059b7bda074",
+      "fullName": "Morgan Davis",
+      "email": "morgan.davis16@example.com",
+      "phone": "0542609214"
+    },
+    {
+      "id": "92537ba2-0734-4b77-89c0-f7f27cb5fbc5",
+      "fullName": "Morgan Martin",
+      "email": "morgan.martin17@example.com",
+      "phone": "0589342590"
+    },
+    {
+      "id": "01309976-ed8d-4291-9d96-873c3cf59082",
+      "fullName": "Casey Smith",
+      "email": "casey.smith18@example.com",
+      "phone": "0500282735"
+    },
+    {
+      "id": "cbef4cb1-57cd-4c60-84e8-7bfb40fd863e",
+      "fullName": "Chris Taylor",
+      "email": "chris.taylor19@example.com",
+      "phone": "0550445086"
+    },
+    {
+      "id": "d180c092-bc19-4f75-b1b6-388b24ba4c09",
+      "fullName": "Cameron Smith",
+      "email": "cameron.smith20@example.com",
+      "phone": "0530748359"
+    },
+    {
+      "id": "e9f5322e-babf-46bb-9698-2f8460e10fe9",
+      "fullName": "Quinn Thompson",
+      "email": "quinn.thompson21@example.com",
+      "phone": "0554815375"
+    },
+    {
+      "id": "9d920924-a61a-41c7-a7a0-040bd9bc26fd",
+      "fullName": "Quinn Miller",
+      "email": "quinn.miller22@example.com",
+      "phone": "0526240314"
+    },
+    {
+      "id": "3fd44170-c067-45a5-8ca8-173d574cf7ce",
+      "fullName": "Sam Brown",
+      "email": "sam.brown23@example.com",
+      "phone": "0590059387"
+    },
+    {
+      "id": "b4d854a5-c7b6-44f6-984a-77529df00cfb",
+      "fullName": "Alex Brown",
+      "email": "alex.brown24@example.com",
+      "phone": "0522619349"
+    },
+    {
+      "id": "7389f37c-639d-43d8-851d-fcd517e5a752",
+      "fullName": "Parker Wilson",
+      "email": "parker.wilson25@example.com",
+      "phone": "0526681041"
+    },
+    {
+      "id": "661f7aa4-9b0c-49d4-bea8-50051cb2ac26",
+      "fullName": "Riley Davis",
+      "email": "riley.davis26@example.com",
+      "phone": "0502279079"
+    },
+    {
+      "id": "1317929e-1588-46d2-bf1f-13c99d45955f",
+      "fullName": "Taylor Moore",
+      "email": "taylor.moore27@example.com",
+      "phone": "0557078408"
+    },
+    {
+      "id": "79af5356-5b4b-4710-9c4a-4cac05dce2a7",
+      "fullName": "Quinn Martin",
+      "email": "quinn.martin28@example.com",
+      "phone": "0552029463"
+    },
+    {
+      "id": "c031574a-7389-4709-91e8-dfbed13aa2c3",
+      "fullName": "Jordan Thomas",
+      "email": "jordan.thomas29@example.com",
+      "phone": "0547009480"
+    },
+    {
+      "id": "d1c6c37f-ad14-43b1-b6be-9e9a7df0004d",
+      "fullName": "Casey Harris",
+      "email": "casey.harris30@example.com",
+      "phone": "0566351254"
+    },
+    {
+      "id": "35fcc109-8724-47e8-b63c-3c0fc1b491ad",
+      "fullName": "Jordan Harris",
+      "email": "jordan.harris31@example.com",
+      "phone": "0577697024"
+    },
+    {
+      "id": "aa52654b-8d2d-4745-a94d-fcade6041e14",
+      "fullName": "Avery White",
+      "email": "avery.white32@example.com",
+      "phone": "0588713175"
+    },
+    {
+      "id": "c5524a25-744e-4cb1-a1c8-0b0f4d982adb",
+      "fullName": "Alex Thomas",
+      "email": "alex.thomas33@example.com",
+      "phone": "0585198965"
+    },
+    {
+      "id": "290d70f2-a54b-4ec5-960f-b24a81ac1e25",
+      "fullName": "Quinn Brown",
+      "email": "quinn.brown34@example.com",
+      "phone": "0538222015"
+    },
+    {
+      "id": "e0ce6074-b5b9-4996-81ec-9e0b223253d9",
+      "fullName": "Drew Davis",
+      "email": "drew.davis35@example.com",
+      "phone": "0546766584"
+    },
+    {
+      "id": "1dd0650c-5419-422f-afe3-a3f272e88659",
+      "fullName": "Jamie Smith",
+      "email": "jamie.smith36@example.com",
+      "phone": "0577164396"
+    },
+    {
+      "id": "00fd8a17-bf4f-4bcc-bad0-9557ec7f2ece",
+      "fullName": "Taylor Harris",
+      "email": "taylor.harris37@example.com",
+      "phone": "0572942140"
+    },
+    {
+      "id": "9b011053-bb84-47e9-ae8e-79ebc570a273",
+      "fullName": "Chris Harris",
+      "email": "chris.harris38@example.com",
+      "phone": "0561914991"
+    },
+    {
+      "id": "ce61edfd-6daa-47ed-8488-42a06a02af38",
+      "fullName": "Jamie Harris",
+      "email": "jamie.harris39@example.com",
+      "phone": "0586761259"
+    },
+    {
+      "id": "2af8ac1f-2647-44de-8167-6631faa6e770",
+      "fullName": "Parker Thompson",
+      "email": "parker.thompson40@example.com",
+      "phone": "0570950101"
+    },
+    {
+      "id": "4153b2fe-134b-48fe-bfc5-0ca4b5cf988a",
+      "fullName": "Alex Smith",
+      "email": "alex.smith41@example.com",
+      "phone": "0531378157"
+    },
+    {
+      "id": "15eda347-7406-49a6-ad6c-2aa0b3269644",
+      "fullName": "Cameron Davis",
+      "email": "cameron.davis42@example.com",
+      "phone": "0547671125"
+    },
+    {
+      "id": "a5befe53-0679-4df6-b152-f798f5fc92ed",
+      "fullName": "Quinn Jackson",
+      "email": "quinn.jackson43@example.com",
+      "phone": "0580638800"
+    },
+    {
+      "id": "48ad0446-05a9-4ace-9c38-3197aa5d0555",
+      "fullName": "Alex Harris",
+      "email": "alex.harris44@example.com",
+      "phone": "0577359756"
+    },
+    {
+      "id": "b4564da4-fcbf-4f96-8bd0-3b4133cbb4ec",
+      "fullName": "Cameron Davis",
+      "email": "cameron.davis45@example.com",
+      "phone": "0538820462"
+    },
+    {
+      "id": "904aefae-32ba-43aa-bdd4-6af9d1d77021",
+      "fullName": "Chris Moore",
+      "email": "chris.moore46@example.com",
+      "phone": "0561136087"
+    },
+    {
+      "id": "2717c1d7-91a8-4612-97b0-0a81600d1892",
+      "fullName": "Morgan Martin",
+      "email": "morgan.martin47@example.com",
+      "phone": "0585646484"
+    },
+    {
+      "id": "3e9ca095-56b4-47b2-8d56-afedbaede539",
+      "fullName": "Avery Smith",
+      "email": "avery.smith48@example.com",
+      "phone": "0569489390"
+    },
+    {
+      "id": "d629350c-5b23-4553-8e37-49cd0bd23e9e",
+      "fullName": "Avery Davis",
+      "email": "avery.davis49@example.com",
+      "phone": "0582876286"
+    },
+    {
+      "id": "6a3ef821-7ef9-4be3-b3f2-47532d662447",
+      "fullName": "Casey Davis",
+      "email": "casey.davis50@example.com",
+      "phone": "0592829461"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "bd129c17-1c17-4db6-89df-48f8fd391411",
+      "customerId": "39822387-18d9-4423-a3b9-42e9a0542566",
+      "roomId": 1,
+      "checkIn": "2025-12-27",
+      "checkOut": "2026-01-03"
+    },
+    {
+      "id": "2d1f72e2-7b30-4473-bd93-b895d8ef7336",
+      "customerId": "b4d854a5-c7b6-44f6-984a-77529df00cfb",
+      "roomId": 2,
+      "checkIn": "2025-12-27",
+      "checkOut": "2026-01-03"
+    },
+    {
+      "id": "ca1c7dfe-d31e-4206-97fd-d3fafbe1e4e1",
+      "customerId": "15eda347-7406-49a6-ad6c-2aa0b3269644",
+      "roomId": 3,
+      "checkIn": "2025-12-27",
+      "checkOut": "2026-01-03"
+    },
+    {
+      "id": "9c754dd2-2038-4393-932d-111964b881e1",
+      "customerId": "9f96ce9b-1b17-4885-8028-5d59bdff152f",
+      "roomId": 4,
+      "checkIn": "2025-12-27",
+      "checkOut": "2026-01-03"
+    },
+    {
+      "id": "a8307441-9d63-4abf-8adf-c0e522711f88",
+      "customerId": "d1c6c37f-ad14-43b1-b6be-9e9a7df0004d",
+      "roomId": 5,
+      "checkIn": "2025-12-27",
+      "checkOut": "2026-01-03"
+    },
+    {
+      "id": "e3fd6823-8b86-40bf-a129-b769ca921e66",
+      "customerId": "9f96ce9b-1b17-4885-8028-5d59bdff152f",
+      "roomId": 6,
+      "checkIn": "2025-12-27",
+      "checkOut": "2026-01-03"
+    },
+    {
+      "id": "3b5c355f-cdd9-44e9-82ff-194a63bb1a81",
+      "customerId": "1b0c5b33-891a-4c11-be28-860d3934d42f",
+      "roomId": 7,
+      "checkIn": "2025-12-27",
+      "checkOut": "2026-01-03"
+    },
+    {
+      "id": "75fd7bdc-569d-4102-9706-371ed600467d",
+      "customerId": "9d920924-a61a-41c7-a7a0-040bd9bc26fd",
+      "roomId": 24,
+      "checkIn": "2025-12-31",
+      "checkOut": "2026-01-03"
+    },
+    {
+      "id": "fbc5620f-b069-4f7f-aff4-c9525a2ee135",
+      "customerId": "c2889d4c-871a-4756-bdda-30484c85114c",
+      "roomId": 10,
+      "checkIn": "2026-01-01",
+      "checkOut": "2026-01-06"
+    },
+    {
+      "id": "3001ed37-fa20-4db6-83bf-7ff1a8028348",
+      "customerId": "d180c092-bc19-4f75-b1b6-388b24ba4c09",
+      "roomId": 11,
+      "checkIn": "2026-01-02",
+      "checkOut": "2026-01-07"
+    },
+    {
+      "id": "a75eaf59-a38f-458d-8991-a32d3ac648a3",
+      "customerId": "b4d854a5-c7b6-44f6-984a-77529df00cfb",
+      "roomId": 9,
+      "checkIn": "2026-01-08",
+      "checkOut": "2026-01-09"
+    },
+    {
+      "id": "6f512bd4-55b8-4d47-9422-fb5e97b326e2",
+      "customerId": "d1c6c37f-ad14-43b1-b6be-9e9a7df0004d",
+      "roomId": 21,
+      "checkIn": "2026-01-08",
+      "checkOut": "2026-01-09"
+    },
+    {
+      "id": "1347910c-d2eb-4ec8-b1bc-9cd7c0672275",
+      "customerId": "571d2a8e-46d8-41c1-9cf0-920d758b692b",
+      "roomId": 1,
+      "checkIn": "2026-01-07",
+      "checkOut": "2026-01-11"
+    },
+    {
+      "id": "7d3881c0-2d59-4e62-8048-fe330b3cfbc7",
+      "customerId": "e1170035-6710-4878-8215-5d5b8451af51",
+      "roomId": 10,
+      "checkIn": "2026-01-10",
+      "checkOut": "2026-01-11"
+    },
+    {
+      "id": "410c46fb-db5e-483e-a675-1a170901942d",
+      "customerId": "d629350c-5b23-4553-8e37-49cd0bd23e9e",
+      "roomId": 21,
+      "checkIn": "2026-01-09",
+      "checkOut": "2026-01-12"
+    },
+    {
+      "id": "e23e3a59-d2f7-4e40-b0b0-bc8bcd0e5c72",
+      "customerId": "7389f37c-639d-43d8-851d-fcd517e5a752",
+      "roomId": 17,
+      "checkIn": "2026-01-14",
+      "checkOut": "2026-01-15"
+    },
+    {
+      "id": "258364a7-7c21-4771-9004-fadcb60134c7",
+      "customerId": "35fcc109-8724-47e8-b63c-3c0fc1b491ad",
+      "roomId": 23,
+      "checkIn": "2026-01-11",
+      "checkOut": "2026-01-16"
+    },
+    {
+      "id": "e605b031-a2bc-4f8a-827d-d6020aca7502",
+      "customerId": "00fd8a17-bf4f-4bcc-bad0-9557ec7f2ece",
+      "roomId": 10,
+      "checkIn": "2026-01-14",
+      "checkOut": "2026-01-17"
+    },
+    {
+      "id": "d71da183-a64b-4fee-84a8-c810e72d6093",
+      "customerId": "79af5356-5b4b-4710-9c4a-4cac05dce2a7",
+      "roomId": 21,
+      "checkIn": "2026-01-16",
+      "checkOut": "2026-01-20"
+    },
+    {
+      "id": "5182f22d-8d72-4cb5-b3b5-bfae9ac9e6ea",
+      "customerId": "f6cb98f9-cda9-4995-a2b6-4d33b673de96",
+      "roomId": 23,
+      "checkIn": "2026-01-20",
+      "checkOut": "2026-01-21"
+    },
+    {
+      "id": "d540d0bd-ce3d-4f75-b354-d294034b4904",
+      "customerId": "67e1b613-4444-43f2-a2c9-f0c60afd6254",
+      "roomId": 11,
+      "checkIn": "2026-01-22",
+      "checkOut": "2026-01-25"
+    },
+    {
+      "id": "124c6503-655a-4041-9163-301814377588",
+      "customerId": "aa52654b-8d2d-4745-a94d-fcade6041e14",
+      "roomId": 1,
+      "checkIn": "2026-01-25",
+      "checkOut": "2026-01-28"
+    },
+    {
+      "id": "c6254e94-7370-4c23-8116-d804ea119fbb",
+      "customerId": "ce61edfd-6daa-47ed-8488-42a06a02af38",
+      "roomId": 25,
+      "checkIn": "2026-01-26",
+      "checkOut": "2026-01-28"
+    },
+    {
+      "id": "b93027ff-69ac-45dc-944a-98782679a2af",
+      "customerId": "6a3ef821-7ef9-4be3-b3f2-47532d662447",
+      "roomId": 2,
+      "checkIn": "2026-01-26",
+      "checkOut": "2026-01-28"
+    },
+    {
+      "id": "30601833-5112-4a4a-b5e9-796e0a385cd0",
+      "customerId": "3e9ca095-56b4-47b2-8d56-afedbaede539",
+      "roomId": 18,
+      "checkIn": "2026-01-31",
+      "checkOut": "2026-02-01"
+    },
+    {
+      "id": "33a28270-9da9-43a1-ac4c-b99c8032863d",
+      "customerId": "ddfd959a-d237-4a3a-9e16-5059b7bda074",
+      "roomId": 19,
+      "checkIn": "2026-02-01",
+      "checkOut": "2026-02-02"
+    },
+    {
+      "id": "03f2a028-d569-43c3-baf9-d4d11a763e16",
+      "customerId": "2af8ac1f-2647-44de-8167-6631faa6e770",
+      "roomId": 4,
+      "checkIn": "2026-02-01",
+      "checkOut": "2026-02-02"
+    },
+    {
+      "id": "cf3955f3-0d79-4f5b-9a77-7a17a1cc5acc",
+      "customerId": "e9f5322e-babf-46bb-9698-2f8460e10fe9",
+      "roomId": 12,
+      "checkIn": "2026-02-01",
+      "checkOut": "2026-02-04"
+    },
+    {
+      "id": "b7174386-db89-497d-94f6-7a3edc81a0e6",
+      "customerId": "b4564da4-fcbf-4f96-8bd0-3b4133cbb4ec",
+      "roomId": 25,
+      "checkIn": "2026-02-03",
+      "checkOut": "2026-02-04"
+    },
+    {
+      "id": "4b7aefe9-fbcf-4e85-9772-c5fe5c31e0bd",
+      "customerId": "64aae9ca-3d08-4fc7-9726-0053954acb26",
+      "roomId": 14,
+      "checkIn": "2026-02-04",
+      "checkOut": "2026-02-05"
+    },
+    {
+      "id": "79a26b8f-bbe2-461c-8469-5e1a4972a43a",
+      "customerId": "290d70f2-a54b-4ec5-960f-b24a81ac1e25",
+      "roomId": 3,
+      "checkIn": "2026-02-01",
+      "checkOut": "2026-02-06"
+    },
+    {
+      "id": "a8fd78c6-4d26-4519-acdb-accefd311fd3",
+      "customerId": "39bec9b9-0f63-42a7-9131-a83e3d6d9711",
+      "roomId": 14,
+      "checkIn": "2026-02-05",
+      "checkOut": "2026-02-08"
+    },
+    {
+      "id": "4e18ae2b-47d6-440f-b446-969815457d14",
+      "customerId": "1317929e-1588-46d2-bf1f-13c99d45955f",
+      "roomId": 8,
+      "checkIn": "2026-02-05",
+      "checkOut": "2026-02-10"
+    },
+    {
+      "id": "8e37f866-a342-4c13-90c9-9e48d9a1e0ad",
+      "customerId": "39822387-18d9-4423-a3b9-42e9a0542566",
+      "roomId": 19,
+      "checkIn": "2026-02-09",
+      "checkOut": "2026-02-12"
+    },
+    {
+      "id": "674aed5e-549c-4bf3-8b26-e354a3657cb3",
+      "customerId": "661f7aa4-9b0c-49d4-bea8-50051cb2ac26",
+      "roomId": 5,
+      "checkIn": "2026-02-11",
+      "checkOut": "2026-02-13"
+    },
+    {
+      "id": "711a7b5a-b245-4e26-9bb0-af91fd7a5300",
+      "customerId": "4153b2fe-134b-48fe-bfc5-0ca4b5cf988a",
+      "roomId": 17,
+      "checkIn": "2026-02-09",
+      "checkOut": "2026-02-14"
+    },
+    {
+      "id": "20c62cf3-b116-420e-922d-24e95d7a28b0",
+      "customerId": "e0ce6074-b5b9-4996-81ec-9e0b223253d9",
+      "roomId": 23,
+      "checkIn": "2026-02-11",
+      "checkOut": "2026-02-15"
+    },
+    {
+      "id": "c7c9651a-987d-4c76-b92b-3e96a62f65cd",
+      "customerId": "15eda347-7406-49a6-ad6c-2aa0b3269644",
+      "roomId": 10,
+      "checkIn": "2026-02-21",
+      "checkOut": "2026-02-23"
+    },
+    {
+      "id": "dfef8691-812f-4f13-91a1-84ad77c07c6c",
+      "customerId": "e4302e1c-bcb4-4ba1-a002-706ab25709fc",
+      "roomId": 23,
+      "checkIn": "2026-02-22",
+      "checkOut": "2026-02-25"
+    },
+    {
+      "id": "bfd011b5-413e-4a0f-8369-45f6867e32ac",
+      "customerId": "9b011053-bb84-47e9-ae8e-79ebc570a273",
+      "roomId": 13,
+      "checkIn": "2026-02-24",
+      "checkOut": "2026-02-26"
+    },
+    {
+      "id": "b184aaaf-729e-4977-8f75-56718a151064",
+      "customerId": "9f96ce9b-1b17-4885-8028-5d59bdff152f",
+      "roomId": 22,
+      "checkIn": "2026-02-27",
+      "checkOut": "2026-03-02"
+    },
+    {
+      "id": "cc5c91b2-076f-413e-80bc-24bb3f26e149",
+      "customerId": "92537ba2-0734-4b77-89c0-f7f27cb5fbc5",
+      "roomId": 17,
+      "checkIn": "2026-02-26",
+      "checkOut": "2026-03-02"
+    },
+    {
+      "id": "2264b701-3925-4712-8e78-aa69705bbf6a",
+      "customerId": "c031574a-7389-4709-91e8-dfbed13aa2c3",
+      "roomId": 20,
+      "checkIn": "2026-02-28",
+      "checkOut": "2026-03-03"
+    },
+    {
+      "id": "b466cc64-9a05-4d71-b200-97414b32ee80",
+      "customerId": "3fd44170-c067-45a5-8ca8-173d574cf7ce",
+      "roomId": 2,
+      "checkIn": "2026-02-27",
+      "checkOut": "2026-03-04"
+    },
+    {
+      "id": "f2d66b0c-8648-48c4-9ce8-d5e5bde8158e",
+      "customerId": "2717c1d7-91a8-4612-97b0-0a81600d1892",
+      "roomId": 25,
+      "checkIn": "2026-03-05",
+      "checkOut": "2026-03-06"
+    },
+    {
+      "id": "c63bbc9b-0364-412f-a769-4c6895146a43",
+      "customerId": "d869c42d-a999-4821-bf95-03e2773dbdf1",
+      "roomId": 5,
+      "checkIn": "2026-03-04",
+      "checkOut": "2026-03-08"
+    },
+    {
+      "id": "bb96b895-3b1c-4b23-bb2c-8a866d23d463",
+      "customerId": "cbef4cb1-57cd-4c60-84e8-7bfb40fd863e",
+      "roomId": 13,
+      "checkIn": "2026-03-07",
+      "checkOut": "2026-03-10"
+    },
+    {
+      "id": "dd2a0387-42b8-461f-8eb1-2fd5f8490c06",
+      "customerId": "c5524a25-744e-4cb1-a1c8-0b0f4d982adb",
+      "roomId": 21,
+      "checkIn": "2026-03-08",
+      "checkOut": "2026-03-10"
+    },
+    {
+      "id": "8721e87c-f138-4c1a-b28c-9d0a29ef6c12",
+      "customerId": "f0a26278-9a72-44b7-b2f9-339667f3f9bf",
+      "roomId": 8,
+      "checkIn": "2026-03-08",
+      "checkOut": "2026-03-11"
+    },
+    {
+      "id": "118fdb40-6185-4bae-99e9-c86da2cc00c7",
+      "customerId": "48ad0446-05a9-4ace-9c38-3197aa5d0555",
+      "roomId": 18,
+      "checkIn": "2026-03-10",
+      "checkOut": "2026-03-11"
+    },
+    {
+      "id": "7fe00bd0-fd18-4133-ae12-1449874d80b2",
+      "customerId": "a5befe53-0679-4df6-b152-f798f5fc92ed",
+      "roomId": 8,
+      "checkIn": "2026-03-12",
+      "checkOut": "2026-03-15"
+    },
+    {
+      "id": "1a3696fe-6574-4624-a9f0-86ec14c8e189",
+      "customerId": "9277d532-da3b-430d-971a-3de9fd67f977",
+      "roomId": 23,
+      "checkIn": "2026-03-14",
+      "checkOut": "2026-03-17"
+    },
+    {
+      "id": "8883f5a8-ef3b-49d2-8066-e286f9949f1e",
+      "customerId": "1dd0650c-5419-422f-afe3-a3f272e88659",
+      "roomId": 3,
+      "checkIn": "2026-03-16",
+      "checkOut": "2026-03-17"
+    },
+    {
+      "id": "2c2c6236-37dc-4803-94b9-ea5d94e05222",
+      "customerId": "fdba47c9-995b-4dd7-8f08-a39e0f4a6c6d",
+      "roomId": 9,
+      "checkIn": "2026-03-13",
+      "checkOut": "2026-03-18"
+    },
+    {
+      "id": "d2d060d6-6a84-4313-9e1a-4a72dc1ff24b",
+      "customerId": "01309976-ed8d-4291-9d96-873c3cf59082",
+      "roomId": 12,
+      "checkIn": "2026-03-20",
+      "checkOut": "2026-03-21"
+    },
+    {
+      "id": "9986e02d-2483-415b-b0e2-a592f6afa7e1",
+      "customerId": "904aefae-32ba-43aa-bdd4-6af9d1d77021",
+      "roomId": 1,
+      "checkIn": "2026-03-19",
+      "checkOut": "2026-03-21"
+    },
+    {
+      "id": "a347d59f-e821-4a5c-b9e4-3eb1a8859670",
+      "customerId": "b4d854a5-c7b6-44f6-984a-77529df00cfb",
+      "roomId": 9,
+      "checkIn": "2025-12-28",
+      "checkOut": "2026-01-06"
+    },
+    {
+      "id": "1f95e81e-7a0b-47f6-a5d6-7ebd25f880cd",
+      "customerId": "39bec9b9-0f63-42a7-9131-a83e3d6d9711",
+      "roomId": 10,
+      "checkIn": "2025-12-27",
+      "checkOut": "2025-12-30"
+    }
+  ]
+}
